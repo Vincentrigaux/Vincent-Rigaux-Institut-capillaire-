@@ -1,1 +1,1 @@
-# Vincent-Rigaux-Institut-capillaire-
+# Vincent-Rigaux-Institut-capillaire
